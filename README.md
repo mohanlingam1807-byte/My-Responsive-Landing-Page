@@ -56,7 +56,7 @@ Inter_Proj_1/
 Once the website is published using GitHub Pages:
 
 1. Open your mobile browser.
-2. Visit the live website URL.
+2. Visit the live website URL.(https://mohanlingam1807-byte.github.io/My-Responsive-Landing-Page/)
 3. The responsive layout will automatically adjust to your phone screen.
 
 You can also test locally using Live Server if your laptop and phone are connected to the same Wi-Fi network. Open the laptop's local network IP address with the Live Server port in your phone browser.
