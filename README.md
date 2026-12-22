@@ -30,8 +30,6 @@ Inter_Proj_1/
 ├── index.html
 ├── style.css
 ├── README.md
-├── pratice.html
-│
 └── image/
     └── logo.png
 ```
